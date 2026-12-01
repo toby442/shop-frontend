@@ -1,0 +1,49 @@
+.form-page a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.form-page h1 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 12px 0 20px;
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.product-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.product-form input,
+.product-form select,
+.product-form textarea {
+  padding: 8px 10px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.form-error {
+  color: #e63946;
+  margin: 0;
+}
+
+.product-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

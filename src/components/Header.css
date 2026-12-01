@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.cart {
+  color: #666;
+}
+
+.header a {
+  text-decoration: none;
+}
+
+.logo {
+  color: #222;
+}
+
+.cart:hover {
+  color: #222;
+}
