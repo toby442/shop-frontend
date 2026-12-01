@@ -1,3 +1,4 @@
+import LoginPage from "./pages/LoginPage";
 import AdminProductForm from "./pages/admin/AdminProductForm";
 import { useState } from "react";
 import { Routes, Route } from "react-router";
@@ -42,6 +43,7 @@ function App() {
         <Route path="products/:id/edit" element={<AdminProductForm />} />
       </Route>
 
+      <Route path="/login" element={<LoginPage />} />
       <Route path="*" element={<p>页面不存在</p>} />
     </Routes>
   );
