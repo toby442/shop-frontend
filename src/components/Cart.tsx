@@ -1,11 +1,15 @@
-import type { Product } from '../types';
-import './Cart.css';
+import { calcTotal } from "../utils/cart";
+import type { Product } from "../types";
+import "./Cart.css";
 
-function Cart({ items, onRemove }: {
+function Cart({
+  items,
+  onRemove,
+}: {
   items: Product[];
   onRemove: (index: number) => void;
 }) {
-  const total = items.reduce((sum, item) => sum + item.price, 0);
+  const total = calcTotal(items);
 
   return (
     <div className="cart-panel">
